@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/doc/" />
+  <Folder Name="/src/">
+    <Project Path="src/BlaisePascal.Vehicles.Domain/BlaisePascal.Vehicles.Domain.csproj" />
+  </Folder>
+  <Folder Name="/test/" />
+</Solution>
