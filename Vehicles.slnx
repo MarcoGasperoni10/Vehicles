@@ -2,6 +2,7 @@
   <Folder Name="/doc/" />
   <Folder Name="/src/">
     <Project Path="src/BlaisePascal.Vehicles.Domain/BlaisePascal.Vehicles.Domain.csproj" />
+    <Project Path="src/BlaisePascal.Vehicles.UIConsole/BlaisePascal.Vehicles.UIConsole.csproj" Id="8226a6d3-8951-455d-b85f-7d6b2848a34b" />
   </Folder>
   <Folder Name="/test/" />
 </Solution>
